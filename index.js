@@ -5,7 +5,7 @@ const PREFIX = '';
 
 bot.on('ready', () =>{
     console.log('!!This bot is online.');
-    bot.user.setActivity('Type help in chat - For commands list');
+    bot.user.setActivity('Type staff - for staff commands.');
 })
 
  
@@ -17,7 +17,7 @@ bot.on('message', message=>{
 
     mention = message.mentions.users.first();
 
-    if (msg.startsWith ('hdsfdjhsfhjdfh')) {
+    if (msg.startsWith ('sdhhjdshjd')) {
         if (mention == null) {  return; }
         message.delete();
         mentionMessage = message.content.slice (14);
@@ -29,38 +29,6 @@ bot.on('message', message=>{
     let args = message.content.substring(PREFIX.length).split(" ");
 
     switch(args[0]){
-        case 'infoGames':
-            message.channel.send('> Please use: .infogames (ALL LOWERCASE) - for our current immediate news as of now.')
-        break;
-
-        case 'infoMinecraft':
-            message.channel.send('> Please use: .infominecraft (ALL LOWERCASE) - for our current immediate news as of now.')
-        break;
-
-        case 'hello':
-            message.channel.send('> Hello  there! How is your day going?')
-        break;
-
-        case 'hi':
-            message.channel.send('> Hey there, how are ya doing? :D')
-        break;
-
-        case 'server':
-            message.channel.send('> Server IP and Port for CrixCraft, IP: 145.239.4.186 and Port: 19132 (DEFAULT)')
-        break;
-
-        case 'new':
-            message.channel.send('> Welcome the the community! We are proud to have you! We also hope youre having a fantastic day!')
-        break;
-
-        case 'infoRoblox':
-            message.channel.send('> Please use: .inforoblox (ALL LOWERCASE) - for our current immediate news as of now.')
-        break;
-
-        case 'infoGta':
-            message.channel.send('> Please use: .infogta (ALL LOWERCASE) - for our current immediate news as of now.')
-        break;
-
         case 'infovpn':
             message.channel.send('> Current Intern at Crixs Community, Became part of the Community in summer of 2020. Created at 2020-04-13 19:57:19 UTC, Discord ID: 699347509994061935')
         break;
