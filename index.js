@@ -33,10 +33,6 @@ bot.on('message', message=>{
             message.channel.send('> Current Intern at Crixs Community, Became part of the Community in summer of 2020. Created at 2020-04-13 19:57:19 UTC, Discord ID: 699347509994061935')
         break;
 
-        case 'infoalan':
-            message.channel.send('> Current Moderator at Crixs Community, Became part of the Community in spring-summer of 2020. Created at 2019-10-20 12:44:32 UTC UTC, Discord ID: 635458332139716608')
-        break;
-
         case 'infocrashing':
             message.channel.send('> Current Admin at Crixs Community, Became part of the Community in spring-summer of 2020. Created at 2018-11-18 02:00:02 UTC, Discord ID: 513533815545659418')
         break;
