@@ -105,6 +105,6 @@ bot.on('message', message=>{
     }
 })
 
-
+// test
 
 bot.login(process.env.token);
