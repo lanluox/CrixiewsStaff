@@ -89,6 +89,10 @@ bot.on('message', message=>{
             message.channel.send('> Moderator at Crixs Community, joined Summer of 2020. Created at 2019-10-21 14:55:39 UTC, Discord ID: 635853716062208011')
         break;
 
+        case 'test':
+            message.channel.send('> Test complete.')
+        break;
+
         case 'staff':
         const embed88 = new Discord.MessageEmbed()
         .setTitle('CRIXIEWS: Current Discord staff members')
@@ -100,6 +104,7 @@ bot.on('message', message=>{
         break;
     }
 })
+
 
 
 bot.login(process.env.token);
